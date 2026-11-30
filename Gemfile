@@ -56,7 +56,7 @@ end
 gem "omniauth", "~> 2.4"
 gem "omniauth-oauth2", "~> 1.10"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
-gem "slack-ruby-client", "~> 3.3"
+gem "slack-ruby-client", "~> 3.4"
 gem "faraday", "~> 2.15"
 
 gem "webmock", "~> 3.38", group: :test
