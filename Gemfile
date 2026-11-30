@@ -59,7 +59,7 @@ gem "omniauth-rails_csrf_protection", "~> 2.0"
 gem "slack-ruby-client", "~> 3.3"
 gem "faraday", "~> 2.15"
 
-gem "webmock", "~> 3.38", group: :test
+gem "webmock", "~> 3.42", group: :test
 
 gem "csv", "~> 3.3"
 
